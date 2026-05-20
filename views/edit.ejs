@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <h1>Edit Student</h1>
+      <%- include("partials/nav") %>
+
+      <section class="card form-card">
+        <form action="/students/update/<%= student.id %>" method="POST">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" value="<%= student.name %>" required />
+
+          <label for="course">Course</label>
+          <input
+            id="course"
+            name="course"
+            type="text"
+            value="<%= student.course %>"
+            required
+          />
+
+          <label for="marks">Marks</label>
+          <input
+            id="marks"
+            name="marks"
+            type="number"
+            min="0"
+            value="<%= student.marks %>"
+            required
+          />
+
+          <div class="form-actions">
+            <button class="button" type="submit">Update Student</button>
+            <a class="button secondary" href="/">Back to Home</a>
+          </div>
+        </form>
+      </section>
+    </div>
+  </body>
+</html>

@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title><%= title %></title>
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <div class="page-shell">
+      <h1>Home Page</h1>
+      <p class="lead">A simple student portal.</p>
+
+      <%- include("partials/nav") %>
+
+      <section class="card home-card">
+        <h2>Welcome</h2>
+        <p>This is the main page of the student portal.</p>
+        <p>Use the links above to open the student pages.</p>
+        <div class="home-actions">
+          <a class="button" href="/students">View Students</a>
+          <a class="button secondary" href="/students/add">Add Student</a>
+        </div>
+      </section>
+    </div>
+  </body>
+</html>
